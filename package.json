@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "odbc": "^2.4.9",
+    "xlsx": "^0.18.5"
+  }
+}
